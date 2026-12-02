@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · WiseCrawl</title>
+<meta name="description" content="How WiseCrawl, an SEO plugin for Claude, accesses, uses and stores Google user data.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p><a href="./">← WiseCrawl</a></p>
+  <h1>Privacy policy</h1>
+  <p class="lead">Last updated: 2 December 2026</p>
+
+  <p>This policy covers WiseCrawl, a plugin for Claude Code (the "app"). Its home page is
+  <a href="https://wisecrawl.com/">wisecrawl.com</a>.
+  The app is software you run on your own computer. Its publisher operates no server for
+  it and does not collect, receive or store any of your data.</p>
+
+  <h2>Google data the app accesses</h2>
+  <p>When you sign in with your Google account, the app asks for two read-only permissions:</p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/webmasters.readonly</code>: view Search Console
+    data for the sites your account can access (search performance, URL index status,
+    sitemaps).</li>
+    <li><code>https://www.googleapis.com/auth/analytics.readonly</code>: see and download
+    Google Analytics data for the properties your account can access (reports and the list
+    of properties).</li>
+  </ul>
+  <p>The sign-in happens on Google's own pages. The app identifies itself to Google as
+  "WiseCrawl"; that identity is the same for every user and gives its publisher no access
+  to your account or your data.</p>
+  <p>The app does not request your name, email address, contacts or any other Google data,
+  and it cannot modify or delete anything in Search Console or Google Analytics.</p>
+
+  <h2>How the data is used</h2>
+  <p>The data is used only to show you SEO reports and analysis about your own sites, at
+  your request. It is not used for advertising, not sold, and not used to build profiles.</p>
+
+  <h2>Where the data goes</h2>
+  <ul>
+    <li><strong>Your computer.</strong> The scripts request data from Google's APIs and
+    print it or save it to files you choose, on your machine.</li>
+    <li><strong>Your Claude session.</strong> When you use the app through Claude, the
+    report data the scripts produce becomes part of your conversation and is processed by
+    Anthropic under your own agreement with Anthropic. Your Google sign-in credentials are
+    not part of that data.</li>
+    <li><strong>Nowhere else.</strong> The app sends requests only to Google's sign-in and
+    API endpoints, and to the website you ask it to crawl. It has no analytics, telemetry
+    or third-party services.</li>
+  </ul>
+
+  <h2>What is stored, and for how long</h2>
+  <p>The app stores, on your computer only, in the folder <code>~/.config/gsc-ga4-seo/</code>
+  with permissions limited to your user account:</p>
+  <ul>
+    <li>an OAuth client file, only if you chose to sign in through your own Google Cloud
+    project instead of the WiseCrawl app;</li>
+    <li>a sign-in token that lets the app read your data without asking again;</li>
+    <li>your default site and property IDs.</li>
+  </ul>
+  <p>These stay until you delete them. Report files are kept only where you save them. The
+  app keeps no other copy of your Google data.</p>
+
+  <h2>Removing access and deleting data</h2>
+  <ul>
+    <li>Run <code>auth.py logout</code> to revoke the sign-in with Google and delete the
+    stored token.</li>
+    <li>Or remove the app at
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Delete the folder <code>~/.config/gsc-ga4-seo/</code> and any report files to remove
+    everything the app stored.</li>
+  </ul>
+
+  <h2>Google API Services User Data Policy</h2>
+  <p>The app's use and transfer of information received from Google APIs adheres to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API
+  Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Changes and contact</h2>
+  <p>Changes to this policy are published on this page with a new date. Questions can be
+  raised at
+  <a href="https://github.com/rezartr/wisecrawl-site/issues">github.com/rezartr/wisecrawl-site/issues</a>.</p>
+
+  <footer>
+    <a href="./">Home</a> ·
+    <a href="https://github.com/rezartr/wisecrawl-site/issues">Contact</a>
+  </footer>
+</main>
+</body>
+</html>
