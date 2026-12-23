@@ -5,20 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WiseCrawl: ask Claude about your site’s SEO</title>
 <meta name="description" content="WiseCrawl is a plugin for Claude that reads your Google Search Console and Google Analytics data, read-only, and crawls your site to tell you what to improve.">
-<meta name="theme-color" content="#5eead4">
+<meta name="theme-color" content="#eceffb">
 <link rel="canonical" href="https://wisecrawl.com/">
 <meta property="og:title" content="WiseCrawl: ask Claude about your site’s SEO">
 <meta property="og:description" content="WiseCrawl is a plugin for Claude that reads your Google Search Console and Google Analytics data, read-only, and crawls your site to tell you what to improve.">
 <meta property="og:url" content="https://wisecrawl.com/">
-<meta property="og:image" content="https://wisecrawl.com/icon.png">
-<link rel="icon" href="icon.png">
+<meta property="og:image" content="https://wisecrawl.com/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
 <link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script src="site.js" defer></script>
 </head>
 <body>
 <header class="top"><div class="w">
-  <a class="brand" href="./"><img src="icon.png" alt="">WiseCrawl</a>
+  <a class="brand" href="./"><img src="icon.svg" alt="">WiseCrawl</a>
   <nav aria-label="Main"><a href="guide.html">Guide</a><a href="privacy.html">Privacy</a></nav>
 </div></header>
 <main>
@@ -33,10 +35,10 @@
       <button type="button" role="tab" id="t0" aria-controls="a0" aria-selected="true">Why did my traffic drop?</button><button type="button" role="tab" id="t1" aria-controls="a1" aria-selected="false">What should I fix first?</button><button type="button" role="tab" id="t2" aria-controls="a2" aria-selected="false">What am I close to ranking for?</button><button type="button" role="tab" id="t3" aria-controls="a3" aria-selected="false">Which pages do people leave?</button>
       <small role="presentation">Example answers for an invented coffee site.</small></div>
     <div><div class="ans" role="tabpanel" id="a0" aria-labelledby="t0"><p>Clicks fell 31%, from 4,820 to 3,326. Two pages lost 84% of them.</p><p class="why">/french-press-guide lost 870 clicks as it slid from position 3.1 to 7.8. /coffee-grinders lost all 390 because it was set to “noindex”.</p><figure><svg class="chart" viewBox="0 0 760 256" role="img" aria-label="Daily clicks for 28 days. The current period follows the previous one for nine days, then falls to about half.">
-<path d="M5 220H755" stroke="#2b627a" stroke-width="2"/><path d="M241 26V220" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 6"/>
-<polyline points="5.0,63.5 32.8,47.7 60.6,52.9 88.3,54.0 116.1,69.2 143.9,82.8 171.7,71.3 199.4,65.3 227.2,53.3 255.0,43.7 282.8,60.6 310.6,69.5 338.3,75.8 366.1,80.4 393.9,60.1 421.7,51.0 449.4,51.9 477.2,52.0 505.0,72.7 532.8,80.0 560.6,71.5 588.3,67.8 616.1,49.7 643.9,45.9 671.7,61.2 699.4,66.4 727.2,79.2 755.0,78.8" fill="none" stroke="#6f97a6" stroke-width="3" stroke-linejoin="round"/>
-<polyline class="line" pathLength="1" points="5.0,55.3 32.8,56.4 60.6,71.4 88.3,84.8 116.1,73.4 143.9,67.5 171.7,55.7 199.4,46.2 227.2,63.0 255.0,89.5 282.8,112.0 310.6,131.9 338.3,138.1 366.1,133.4 393.9,133.8 421.7,133.9 449.4,144.5 477.2,148.3 505.0,143.9 532.8,142.0 560.6,132.7 588.3,130.8 616.1,138.6 643.9,141.3 671.7,147.9 699.4,147.7 727.2,137.4 755.0,135.1" fill="none" stroke="#5eead4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="241" y="16" text-anchor="middle" style="fill:#fbbf24">Drop starts</text><text x="755" y="22" text-anchor="end">Previous 28 days</text><text x="755" y="206" text-anchor="end" style="fill:#5eead4">Last 28 days</text>
+<path d="M5 220H755" stroke="#3b4378" stroke-width="2"/><path d="M241 26V220" stroke="#ff7a59" stroke-width="2" stroke-dasharray="4 6"/>
+<polyline points="5.0,63.5 32.8,47.7 60.6,52.9 88.3,54.0 116.1,69.2 143.9,82.8 171.7,71.3 199.4,65.3 227.2,53.3 255.0,43.7 282.8,60.6 310.6,69.5 338.3,75.8 366.1,80.4 393.9,60.1 421.7,51.0 449.4,51.9 477.2,52.0 505.0,72.7 532.8,80.0 560.6,71.5 588.3,67.8 616.1,49.7 643.9,45.9 671.7,61.2 699.4,66.4 727.2,79.2 755.0,78.8" fill="none" stroke="#6a73ac" stroke-width="3" stroke-linejoin="round"/>
+<polyline class="line" pathLength="1" points="5.0,55.3 32.8,56.4 60.6,71.4 88.3,84.8 116.1,73.4 143.9,67.5 171.7,55.7 199.4,46.2 227.2,63.0 255.0,89.5 282.8,112.0 310.6,131.9 338.3,138.1 366.1,133.4 393.9,133.8 421.7,133.9 449.4,144.5 477.2,148.3 505.0,143.9 532.8,142.0 560.6,132.7 588.3,130.8 616.1,138.6 643.9,141.3 671.7,147.9 699.4,147.7 727.2,137.4 755.0,135.1" fill="none" stroke="#b9c4ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="241" y="16" text-anchor="middle" style="fill:#ff7a59">Drop starts</text><text x="755" y="22" text-anchor="end">Previous 28 days</text><text x="755" y="206" text-anchor="end" style="fill:#b9c4ff">Last 28 days</text>
 <text class="day" x="5" y="244">Day 1</text><text class="day" x="755" y="244" text-anchor="end">Day 28</text></svg></figure></div><div class="ans" role="tabpanel" id="a1" aria-labelledby="t1" hidden><p>Three fixes, starting with a page Google was told to ignore.</p><p class="why">Ordered by the clicks at stake.</p><ol class="fixes"><li><b>1</b><div><strong>Remove “noindex” from /coffee-grinders</strong><small>It earned 390 clicks in the previous 28 days and none since. The tag tells Google to leave the page out.</small></div></li><li><b>2</b><div><strong>Put “french press ratio” in the title of /french-press-guide</strong><small>9,200 impressions at position 5.4, and the title doesn’t mention it.</small></div></li><li><b>3</b><div><strong>Redirect /shop/filters to /filters</strong><small>It returns “not found”, and 12 of your pages still link to it.</small></div></li></ol></div><div class="ans" role="tabpanel" id="a2" aria-labelledby="t2" hidden><p>“french press ratio” is your best chance.</p><p class="why">People already see you for these searches. The number is your average position in Google.</p><div class="rail"><div><span>french press ratio<small>9,200 impressions</small></span><i><b style="left:23.2%">5.4</b></i></div><div><span>grind size for french press<small>4,100 impressions</small></span><i><b style="left:32.1%">7.1</b></i></div><div><span>cold brew at home<small>3,650 impressions</small></span><i><b style="left:41.1%">8.8</b></i></div><div class="far"><span>burr or blade grinder<small>2,900 impressions</small></span><i><b style="left:55.8%">11.6</b></i></div><div class="far"><span>best beans for espresso<small>1,800 impressions</small></span><i><b style="left:69.5%">14.2</b></i></div></div></div><div class="ans" role="tabpanel" id="a3" aria-labelledby="t3" hidden><p>/cold-brew gets 640 visits from search, but only 22% engage.</p><p class="why">People search for a recipe, and the page opens with a list of products.</p><div class="bars"><div><span>/water-temperature</span><i><b style="width:64%"></b></i><span>64% of 330</span></div><div><span>/espresso-basics</span><i><b style="width:61%"></b></i><span>61% of 510</span></div><div><span>/french-press-guide</span><i><b style="width:57%"></b></i><span>57% of 930</span></div><div class="bad"><span>/cold-brew</span><i><b style="width:22%"></b></i><span>22% of 640</span></div></div></div></div>
   </div>
 </div></section>
