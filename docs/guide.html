@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WiseCrawl guide: install, connect and ask</title>
+<meta name="description" content="How to install WiseCrawl in Claude, connect Google Search Console and Google Analytics, and what you can ask it about your website.">
+<link rel="canonical" href="https://wisecrawl.com/guide.html">
+<meta property="og:title" content="WiseCrawl guide: install, connect and ask">
+<meta property="og:description" content="How to install WiseCrawl in Claude, connect Google Search Console and Google Analytics, and what you can ask it about your website.">
+<meta property="og:url" content="https://wisecrawl.com/guide.html">
+<meta property="og:image" content="https://wisecrawl.com/icon.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="brand" href="./"><img src="icon.png" alt="">WiseCrawl</a>
+  <nav aria-label="Main"><a href="guide.html" aria-current="page">Guide</a><a href="privacy.html">Privacy</a></nav>
+</div></div>
+<header class="head"><div class="in"><h1>WiseCrawl guide</h1><p class="lead">Install it, sign in to Google once, then ask Claude about your site.</p></div></header>
+<nav class="toc" aria-label="On this page"><div class="in"><a href="#start">Before you start</a><a href="#install">Install</a><a href="#connect">Connect Google</a><a href="#ask">What to ask</a><a href="#reads">What it reads</a><a href="#permissions">Permissions</a><a href="#limits">Limits</a><a href="#help">Problems</a><a href="#remove">Remove it</a></div></nav>
+<main class="doc">
+<h2 id="start">Before you start</h2>
+<ul>
+<li><strong>Claude on your computer:</strong> either <a href="https://claude.com/claude-code">Claude Code</a> or the <a href="https://claude.com/download">Claude desktop app</a>. WiseCrawl does not work on the claude.ai website or in the phone apps.</li>
+<li><strong>Python 3.8 or newer.</strong> Check with <code>python3 --version</code>, or <code>python --version</code> on Windows. If it is missing, <a href="https://www.python.org/downloads/">download it</a>.</li>
+<li><strong>A Google account that can already see your site</strong> in <a href="https://search.google.com/search-console">Search Console</a> and in Google Analytics 4. WiseCrawl can only see what that account sees.</li>
+<li><strong>Access to WiseCrawl.</strong> It is in early access, so you need either an invitation to its GitHub repository or the <code>wisecrawl.mcpb</code> file. <a href="https://github.com/rezartr/wisecrawl-site/issues">Ask for access</a>.</li>
+</ul>
+
+<h2 id="install">Install</h2>
+<p>Pick one. Both give Claude the same tools, and one Google sign-in serves both.</p>
+<h3>In the Claude desktop app, with the file</h3>
+<ol>
+<li>Double-click <code>wisecrawl.mcpb</code>. If nothing opens, go to Settings, then Extensions, then Advanced settings, and choose Install Extension.</li>
+<li>Confirm the installation, then start a new chat.</li>
+</ol>
+<h3>In Claude Code, from GitHub</h3>
+<p>Accept the invitation to the repository first. Claude Code downloads it with the GitHub sign-in already on your computer. If you have none, install the <a href="https://cli.github.com">GitHub CLI</a> and run these in a terminal:</p>
+<div class="cmd"><pre>gh auth login
+gh auth setup-git</pre><button type="button">Copy</button></div>
+<p>Then run these in Claude Code, one at a time:</p>
+<div class="cmd"><pre>/plugin marketplace add rezartr/gsc-ga4-crawler</pre><button type="button">Copy</button></div>
+<div class="cmd"><pre>/plugin install gsc-ga4-crawler@gsc-ga4-crawler</pre><button type="button">Copy</button></div>
+<div class="cmd"><pre>/reload-plugins</pre><button type="button">Copy</button></div>
+
+<h2 id="connect">Connect Google</h2>
+<p>You do this once. Tell Claude:</p>
+<div class="cmd"><pre>Connect WiseCrawl to my Search Console and Analytics</pre><button type="button">Copy</button></div>
+<ol>
+<li>A Google sign-in page opens, or Claude gives you a link to it. Choose the account that can see your site.</li>
+<li>If you see “Google hasn’t verified this app”, choose Advanced, then Go to WiseCrawl. This appears because Google has not verified WiseCrawl yet.</li>
+<li>Leave both boxes ticked and approve. Without both, part of the data will be missing.</li>
+<li>Go back to Claude. It lists the sites it can read, and asks which one you mean if there are several.</li>
+</ol>
+
+<h2 id="ask">What to ask</h2>
+<p>Write the way you would to a colleague, and name your site or page. A good first question:</p>
+<div class="cmd"><pre>Audit example.com and tell me what to fix first</pre><button type="button">Copy</button></div>
+<h3>Find out what is wrong</h3>
+<table class="q"><thead><tr><th>Ask Claude</th><th>What you get</th></tr></thead><tbody><tr><td>Why did organic traffic drop since August? Is it seasonal?</td><td>The pages, searches, countries and devices that lost clicks, and the most likely cause</td></tr><tr><td>Is /pricing indexed by Google? If not, why?</td><td>Google’s own verdict for the page, when it last visited, and which address it treats as the main one</td></tr><tr><td>Which of my pages have missing titles, errors or thin content?</td><td>A crawl of your site with the issues found on each page</td></tr></tbody></table>
+<h3>Find what to improve</h3>
+<table class="q"><thead><tr><th>Ask Claude</th><th>What you get</th></tr></thead><tbody><tr><td>Which searches am I close to ranking for?</td><td>Searches in positions 4 to 20 that people really make, with the page that ranks for each</td></tr><tr><td>How should I change /pricing to rank better?</td><td>Edits to the title, headings and content, tied to the searches the page already appears for</td></tr><tr><td>Do any of my pages compete for the same keywords?</td><td>Searches where two or more of your pages share the impressions</td></tr><tr><td>Which pages get search traffic but nobody engages?</td><td>Pages with visits from search but low engagement or no key events</td></tr></tbody></table>
+<h3>Keep track</h3>
+<table class="q"><thead><tr><th>Ask Claude</th><th>What you get</th></tr></thead><tbody><tr><td>What changed in the last 28 days?</td><td>The biggest winners and losers compared with the 28 days before</td></tr><tr><td>Write my SEO report for last month</td><td>A summary of search and analytics results you can share</td></tr><tr><td>How does organic search compare with my other channels?</td><td>Visits from search next to direct, social, paid and referral</td></tr><tr><td>Which old articles should I merge or remove?</td><td>Pages with almost no clicks or visits, and which ones to redirect</td></tr></tbody></table>
+<p>You can keep going from any answer. Ask why, ask for the rows behind a number, or ask Claude to write the new title for you.</p>
+
+<h2 id="reads">What it reads</h2>
+<h3>From Google Search Console</h3>
+<ul>
+<li>Clicks, impressions, click rate and average position, by search, page, country, device and date, for up to 16 months</li>
+<li>Whether a page is indexed, the reason if it is not, and when Google last visited</li>
+<li>Your submitted sitemaps, with their errors and warnings</li>
+</ul>
+<h3>From Google Analytics 4</h3>
+<ul>
+<li>Visits, engagement rate, time on site, bounce rate and key events for people who arrive from organic search</li>
+<li>Visits by channel</li>
+<li>Any other standard report you ask for, by the dimensions and metrics in your property</li>
+</ul>
+<h3>From your website</h3>
+<ul>
+<li>Status codes and redirects, titles, meta descriptions, headings, word counts, canonical and language tags, structured data types</li>
+<li>Internal links, how many clicks deep a page is, and images without alternative text</li>
+</ul>
+<p>The crawler follows your robots.txt, waits between requests and stops at a page limit. Only crawl sites you own or are allowed to audit.</p>
+
+<h2 id="permissions">Permissions</h2>
+<p>WiseCrawl asks Google for two permissions. <strong>Both are read-only, and it has no write permission of any kind.</strong></p>
+<table class="q"><thead><tr><th>Permission</th><th>What it means</th></tr></thead><tbody><tr><td>View Search Console data<br><code>webmasters.readonly</code></td><td>Read search results data, index status and sitemaps. It can’t submit or remove sitemaps, request indexing, or change users or settings.</td></tr><tr><td>See and download your Google Analytics data<br><code>analytics.readonly</code></td><td>Read reports and the list of your properties. It can’t edit properties, events or users.</td></tr></tbody></table>
+<p>Your sign-in is saved only on your computer. Installing WiseCrawl from someone does not let you see their data, or let them see yours. The results that Claude reads become part of your Claude conversation. The <a href="privacy.html">privacy policy</a> has the details.</p>
+<p class="note">WiseCrawl doesn’t edit your website either. It tells you what to change. If your site’s files are open in Claude Code, you can ask Claude to make the change there, and Claude Code’s own permissions apply.</p>
+
+<h2 id="limits">Limits</h2>
+<ul>
+<li>Search Console data is about three days behind, and Google hides very rare searches.</li>
+<li>Search Console clicks and Analytics visits never match, because they count different things. Compare the trends.</li>
+<li>The crawler does not run JavaScript. Pages built in the browser can look empty to it.</li>
+<li>Backlinks, competitors, search volumes and Core Web Vitals are not covered.</li>
+<li>Until Google verifies the app, only 100 people in total can sign in.</li>
+</ul>
+
+<h2 id="help">Problems</h2>
+<table class="q"><thead><tr><th>You see</th><th>Do this</th></tr></thead><tbody><tr><td>The plugin can’t be found or downloaded</td><td>Check that you accepted the GitHub invitation, and that <code>gh auth status</code> shows the same account.</td></tr><tr><td>“Google hasn’t verified this app”</td><td>Expected for now. Choose Advanced, then Go to WiseCrawl.</td></tr><tr><td>“Sign-in has expired or was revoked”</td><td>Ask Claude to connect WiseCrawl to Google again.</td></tr><tr><td>“User does not have sufficient permission”</td><td>You signed in with an account that can’t see this site. Connect again with the right one.</td></tr><tr><td>Claude uses the wrong Analytics property</td><td>Tell it the property’s number, found in Analytics under Admin, Property details.</td></tr><tr><td>Claude answers without your data</td><td>Mention WiseCrawl by name, for example “Use WiseCrawl to audit example.com”.</td></tr></tbody></table>
+<p>Still stuck? <a href="https://github.com/rezartr/wisecrawl-site/issues">Contact us</a>. The contact page is public, so leave out private data.</p>
+
+<h2 id="remove">Remove it</h2>
+<ol>
+<li>Ask Claude to sign WiseCrawl out of Google, or remove the app in your <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</li>
+<li>In the desktop app, remove it under Settings, Extensions. In Claude Code, run this:</li>
+</ol>
+<div class="cmd"><pre>/plugin uninstall gsc-ga4-crawler@gsc-ga4-crawler</pre><button type="button">Copy</button></div>
+</main>
+<footer><div class="in">
+  <span>WiseCrawl is an independent project, not made or endorsed by Google or Anthropic.</span>
+  <nav aria-label="Footer"><a href="guide.html">Guide</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/rezartr/wisecrawl-site/issues">Contact</a></nav>
+</div></footer>
+<script>
+for (const button of document.querySelectorAll(".cmd button")) button.addEventListener("click", async () => {
+  const text = button.previousElementSibling;
+  try { await navigator.clipboard.writeText(text.textContent); button.textContent = "Copied"; }
+  catch { getSelection().selectAllChildren(text); button.textContent = "Selected"; }
+  setTimeout(() => { button.textContent = "Copy"; }, 1500);
+});
+</script>
+</body>
+</html>

@@ -3,54 +3,69 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WiseCrawl: SEO analysis for Claude from your real search data</title>
-<meta name="description" content="WiseCrawl is a Claude Code plugin that reads your Google Search Console and Google Analytics 4 data, read-only, for SEO analysis.">
+<title>WiseCrawl: ask Claude about your site’s SEO</title>
+<meta name="description" content="WiseCrawl is a plugin for Claude that reads your Google Search Console and Google Analytics data, read-only, and crawls your site to tell you what to improve.">
+<link rel="canonical" href="https://wisecrawl.com/">
+<meta property="og:title" content="WiseCrawl: ask Claude about your site’s SEO">
+<meta property="og:description" content="WiseCrawl is a plugin for Claude that reads your Google Search Console and Google Analytics data, read-only, and crawls your site to tell you what to improve.">
+<meta property="og:url" content="https://wisecrawl.com/">
+<meta property="og:image" content="https://wisecrawl.com/icon.png">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="top"><div class="in">
+  <a class="brand" href="./"><img src="icon.png" alt="">WiseCrawl</a>
+  <nav aria-label="Main"><a href="guide.html">Guide</a><a href="privacy.html">Privacy</a></nav>
+</div></div>
 <main>
-  <header>
-    <img src="icon.png" alt="" width="96" height="96">
-    <h1>WiseCrawl</h1>
-    <p class="lead">A Claude Code plugin that reads your Google Search Console
-    and Google Analytics 4 data and crawls your site, so SEO analysis rests on your real
-    numbers.</p>
-  </header>
-
-  <h2>What the app does</h2>
-  <p>WiseCrawl is a set of scripts that run on your own computer. After you sign in with your
-  Google account, they fetch:</p>
-  <ul>
-    <li>Search Console performance data: clicks, impressions, click-through rate and average
-    position by query and page, the index status of a URL, and submitted sitemaps.</li>
-    <li>Google Analytics 4 reports: sessions, engagement and key events, for example by
-    landing page and channel.</li>
-  </ul>
-  <p>The scripts also fetch the public pages of your own website to read titles, headings
-  and other on-page elements. Claude then combines the three sources to explain what to
-  improve.</p>
-
-  <h2>How it uses your Google data</h2>
-  <ul>
-    <li>Access is <strong>read-only</strong>. WiseCrawl requests two permissions: view Search
-    Console data, and see and download Google Analytics data. It cannot change anything in
-    either product.</li>
-    <li>Data goes from Google directly to your computer. The project operates no server and
-    receives none of your data.</li>
-    <li>You can remove the app's access at any time in your
-    <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</li>
-  </ul>
-  <p>The details are in the <a href="privacy.html">privacy policy</a>.</p>
-
-  <h2>Availability</h2>
-  <p>WiseCrawl is in early access and not yet open to the public. For questions, or to ask
-  about access, <a href="https://github.com/rezartr/wisecrawl-site/issues">contact us</a>.</p>
-
-  <footer>
-    <a href="privacy.html">Privacy policy</a> ·
-    <a href="https://github.com/rezartr/wisecrawl-site/issues">Contact</a>
-  </footer>
+<section class="band hero"><div class="in">
+  <div>
+    <h1>Ask Claude what to fix on your website</h1>
+    <p class="lead">WiseCrawl is a plugin for Claude. It reads your Google Search Console and Google Analytics data, crawls your pages, and gives Claude your real numbers to answer from.</p>
+    <div class="btns"><a class="btn" href="guide.html">Read the guide</a><a class="plain" href="#access">What it can access</a></div>
+  </div>
+  <svg viewBox="0 0 560 470" role="img" aria-label="A magnifying glass over a list of web pages, showing a rising bar chart">
+<rect x="10" y="20" width="520" height="390" rx="16" fill="#fff" opacity=".07"/><rect x="40" y="70" width="250" height="12" rx="6" fill="#fff" opacity=".30"/><rect x="380" y="70" width="110" height="12" rx="6" fill="#5eead4" opacity=".30"/><rect x="40" y="112" width="190" height="12" rx="6" fill="#fff" opacity=".28"/><rect x="380" y="112" width="84" height="12" rx="6" fill="#5eead4" opacity=".28"/><rect x="40" y="154" width="280" height="12" rx="6" fill="#fff" opacity=".26"/><rect x="380" y="154" width="66" height="12" rx="6" fill="#5eead4" opacity=".26"/><rect x="40" y="196" width="170" height="12" rx="6" fill="#fff" opacity=".24"/><rect x="380" y="196" width="52" height="12" rx="6" fill="#5eead4" opacity=".24"/><rect x="40" y="238" width="230" height="12" rx="6" fill="#fff" opacity=".22"/><rect x="380" y="238" width="40" height="12" rx="6" fill="#5eead4" opacity=".22"/><rect x="40" y="280" width="200" height="12" rx="6" fill="#fff" opacity=".20"/><rect x="380" y="280" width="32" height="12" rx="6" fill="#5eead4" opacity=".20"/><rect x="40" y="322" width="260" height="12" rx="6" fill="#fff" opacity=".18"/><rect x="380" y="322" width="22" height="12" rx="6" fill="#5eead4" opacity=".18"/><rect x="40" y="364" width="150" height="12" rx="6" fill="#fff" opacity=".16"/><rect x="380" y="364" width="16" height="12" rx="6" fill="#5eead4" opacity=".16"/>
+<path d="M352 306 470 424" stroke="#06182a" stroke-width="46" stroke-linecap="round" opacity=".35" transform="translate(8 10)"/>
+<path d="M352 306 470 424" stroke="#fff" stroke-width="42" stroke-linecap="round"/>
+<circle cx="252" cy="206" r="142" fill="#06182a" opacity=".35" transform="translate(8 10)"/>
+<circle cx="252" cy="206" r="132" fill="#123f55" stroke="#fff" stroke-width="28"/>
+<path d="M150 270h204" stroke="#fff" stroke-width="5" opacity=".4"/>
+<rect x="172" y="204" width="40" height="64" rx="7" fill="#5eead4"/><rect x="230" y="164" width="40" height="104" rx="7" fill="#34d399"/><rect x="288" y="118" width="40" height="150" rx="7" fill="#fbbf24"/>
+</svg>
+</div></section>
+<section class="band"><div class="in split">
+  <h2>Ask in plain words</h2>
+  <div><ul class="asks"><li><b>“Audit example.com and tell me what to fix first.”</b><span class='muted'>A list of problems on the pages that earn your traffic, with the numbers behind each one.</span></li><li><b>“Why did organic traffic drop since August?”</b><span class='muted'>Which pages, searches, countries or devices lost clicks, and whether it looks like lost rankings, the season or a tracking fault.</span></li><li><b>“Which searches is /pricing close to ranking for?”</b><span class='muted'>Searches where the page sits in positions 4 to 20, and what to change on the page.</span></li><li><b>“Which pages get search traffic but nobody engages with them?”</b><span class='muted'>Pages that rank well but that visitors leave without doing anything.</span></li></ul>
+  <p style="margin-top:12px"><a href="guide.html#ask">More things to ask</a></p></div>
+</div></section>
+<section class="band field"><div class="in">
+  <h2>What it reads</h2>
+  <div class="three">
+    <div><h3>Google Search Console</h3><p>Clicks, impressions, click rate and average position for your pages and searches, whether Google has indexed a page, and your submitted sitemaps.</p></div>
+    <div><h3>Google Analytics 4</h3><p>Visits, engagement and key events, by landing page and by channel, such as organic search or social.</p></div>
+    <div><h3>Your public pages</h3><p>Titles, descriptions, headings, links, images and status codes, read the way a search engine would fetch them.</p></div>
+  </div>
+</div></section>
+<section class="band dark" id="access"><div class="in">
+  <h2>It can look, but it can’t change anything</h2>
+  <p class="lead" style="margin-top:16px">WiseCrawl asks Google for two permissions, and both are read-only. It uses the data only to answer your questions about your own sites.</p>
+  <div class="two">
+    <div><h3>What you allow</h3><ul><li><strong>View Search Console data.</strong> Used to show how your pages perform in Google search and whether they are indexed.</li><li><strong>See and download your Google Analytics data.</strong> Used to show what visitors do after they arrive.</li></ul></div>
+    <div><h3>Where your data goes</h3><ul><li>From Google straight to your computer. WiseCrawl has no server.</li><li>The results Claude reads become part of your Claude conversation.</li><li>You can <a href="https://myaccount.google.com/permissions">remove access</a> at any time.</li></ul></div>
+  </div>
+  <p style="margin-top:28px">WiseCrawl’s use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The details are in the <a href="privacy.html">privacy policy</a>.</p>
+</div></section>
+<section class="band"><div class="in split">
+  <h2>Try it</h2>
+  <div><p class="lead">You need Claude on your computer, Python 3.8 or newer, and a Google account that can already see your site’s data. The <a href="guide.html">guide</a> covers installing, signing in and your first question.</p>
+  <p class="muted" style="margin-top:14px">WiseCrawl is in early access and by invitation. To ask for access, <a href="https://github.com/rezartr/wisecrawl-site/issues">contact us</a>.</p></div>
+</div></section>
 </main>
+<footer><div class="in">
+  <span>WiseCrawl is an independent project, not made or endorsed by Google or Anthropic.</span>
+  <nav aria-label="Footer"><a href="guide.html">Guide</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/rezartr/wisecrawl-site/issues">Contact</a></nav>
+</div></footer>
 </body>
 </html>
