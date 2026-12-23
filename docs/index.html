@@ -3,54 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WiseCrawl: SEO analysis for Claude from your real search data</title>
-<meta name="description" content="WiseCrawl is a Claude Code plugin that reads your Google Search Console and Google Analytics 4 data, read-only, for SEO analysis.">
+<title>WiseCrawl: ask Claude about your site’s SEO</title>
+<meta name="description" content="WiseCrawl is a plugin for Claude that reads your Google Search Console and Google Analytics data, read-only, and crawls your site to tell you what to improve.">
+<meta name="theme-color" content="#5eead4">
+<link rel="canonical" href="https://wisecrawl.com/">
+<meta property="og:title" content="WiseCrawl: ask Claude about your site’s SEO">
+<meta property="og:description" content="WiseCrawl is a plugin for Claude that reads your Google Search Console and Google Analytics data, read-only, and crawls your site to tell you what to improve.">
+<meta property="og:url" content="https://wisecrawl.com/">
+<meta property="og:image" content="https://wisecrawl.com/icon.png">
 <link rel="icon" href="icon.png">
+<link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
 </head>
 <body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="icon.png" alt="">WiseCrawl</a>
+  <nav aria-label="Main"><a href="guide.html">Guide</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
 <main>
-  <header>
-    <img src="icon.png" alt="" width="96" height="96">
-    <h1>WiseCrawl</h1>
-    <p class="lead">A Claude Code plugin that reads your Google Search Console
-    and Google Analytics 4 data and crawls your site, so SEO analysis rests on your real
-    numbers.</p>
-  </header>
+<section class="hero"><div class="w">
+  <div class="intro">
+    <h1>Ask Claude what to fix on your website</h1>
+    <div><p class="lead">WiseCrawl is a plugin for Claude. It reads your Google Search Console and Google Analytics data, crawls your pages, and answers from your real numbers.</p>
+    <a class="btn" href="guide.html">Get started</a></div>
+  </div>
+  <div class="demo">
+    <div class="asks" role="tablist" aria-label="Example questions" aria-orientation="vertical"><p role="presentation">Pick a question</p>
+      <button type="button" role="tab" id="t0" aria-controls="a0" aria-selected="true">Why did my traffic drop?</button><button type="button" role="tab" id="t1" aria-controls="a1" aria-selected="false">What should I fix first?</button><button type="button" role="tab" id="t2" aria-controls="a2" aria-selected="false">What am I close to ranking for?</button><button type="button" role="tab" id="t3" aria-controls="a3" aria-selected="false">Which pages do people leave?</button>
+      <small role="presentation">Example answers for an invented coffee site.</small></div>
+    <div><div class="ans" role="tabpanel" id="a0" aria-labelledby="t0"><p>Clicks fell 31%, from 4,820 to 3,326. Two pages lost 84% of them.</p><p class="why">/french-press-guide lost 870 clicks as it slid from position 3.1 to 7.8. /coffee-grinders lost all 390 because it was set to “noindex”.</p><figure><svg class="chart" viewBox="0 0 760 256" role="img" aria-label="Daily clicks for 28 days. The current period follows the previous one for nine days, then falls to about half.">
+<path d="M5 220H755" stroke="#2b627a" stroke-width="2"/><path d="M241 26V220" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 6"/>
+<polyline points="5.0,63.5 32.8,47.7 60.6,52.9 88.3,54.0 116.1,69.2 143.9,82.8 171.7,71.3 199.4,65.3 227.2,53.3 255.0,43.7 282.8,60.6 310.6,69.5 338.3,75.8 366.1,80.4 393.9,60.1 421.7,51.0 449.4,51.9 477.2,52.0 505.0,72.7 532.8,80.0 560.6,71.5 588.3,67.8 616.1,49.7 643.9,45.9 671.7,61.2 699.4,66.4 727.2,79.2 755.0,78.8" fill="none" stroke="#6f97a6" stroke-width="3" stroke-linejoin="round"/>
+<polyline class="line" pathLength="1" points="5.0,55.3 32.8,56.4 60.6,71.4 88.3,84.8 116.1,73.4 143.9,67.5 171.7,55.7 199.4,46.2 227.2,63.0 255.0,89.5 282.8,112.0 310.6,131.9 338.3,138.1 366.1,133.4 393.9,133.8 421.7,133.9 449.4,144.5 477.2,148.3 505.0,143.9 532.8,142.0 560.6,132.7 588.3,130.8 616.1,138.6 643.9,141.3 671.7,147.9 699.4,147.7 727.2,137.4 755.0,135.1" fill="none" stroke="#5eead4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="241" y="16" text-anchor="middle" style="fill:#fbbf24">Drop starts</text><text x="755" y="22" text-anchor="end">Previous 28 days</text><text x="755" y="206" text-anchor="end" style="fill:#5eead4">Last 28 days</text>
+<text class="day" x="5" y="244">Day 1</text><text class="day" x="755" y="244" text-anchor="end">Day 28</text></svg></figure></div><div class="ans" role="tabpanel" id="a1" aria-labelledby="t1" hidden><p>Three fixes, starting with a page Google was told to ignore.</p><p class="why">Ordered by the clicks at stake.</p><ol class="fixes"><li><b>1</b><div><strong>Remove “noindex” from /coffee-grinders</strong><small>It earned 390 clicks in the previous 28 days and none since. The tag tells Google to leave the page out.</small></div></li><li><b>2</b><div><strong>Put “french press ratio” in the title of /french-press-guide</strong><small>9,200 impressions at position 5.4, and the title doesn’t mention it.</small></div></li><li><b>3</b><div><strong>Redirect /shop/filters to /filters</strong><small>It returns “not found”, and 12 of your pages still link to it.</small></div></li></ol></div><div class="ans" role="tabpanel" id="a2" aria-labelledby="t2" hidden><p>“french press ratio” is your best chance.</p><p class="why">People already see you for these searches. The number is your average position in Google.</p><div class="rail"><div><span>french press ratio<small>9,200 impressions</small></span><i><b style="left:23.2%">5.4</b></i></div><div><span>grind size for french press<small>4,100 impressions</small></span><i><b style="left:32.1%">7.1</b></i></div><div><span>cold brew at home<small>3,650 impressions</small></span><i><b style="left:41.1%">8.8</b></i></div><div class="far"><span>burr or blade grinder<small>2,900 impressions</small></span><i><b style="left:55.8%">11.6</b></i></div><div class="far"><span>best beans for espresso<small>1,800 impressions</small></span><i><b style="left:69.5%">14.2</b></i></div></div></div><div class="ans" role="tabpanel" id="a3" aria-labelledby="t3" hidden><p>/cold-brew gets 640 visits from search, but only 22% engage.</p><p class="why">People search for a recipe, and the page opens with a list of products.</p><div class="bars"><div><span>/water-temperature</span><i><b style="width:64%"></b></i><span>64% of 330</span></div><div><span>/espresso-basics</span><i><b style="width:61%"></b></i><span>61% of 510</span></div><div><span>/french-press-guide</span><i><b style="width:57%"></b></i><span>57% of 930</span></div><div class="bad"><span>/cold-brew</span><i><b style="width:22%"></b></i><span>22% of 640</span></div></div></div></div>
+  </div>
+</div></section>
 
-  <h2>What the app does</h2>
-  <p>WiseCrawl is a set of scripts that run on your own computer. After you sign in with your
-  Google account, they fetch:</p>
-  <ul>
-    <li>Search Console performance data: clicks, impressions, click-through rate and average
-    position by query and page, the index status of a URL, and submitted sitemaps.</li>
-    <li>Google Analytics 4 reports: sessions, engagement and key events, for example by
-    landing page and channel.</li>
-  </ul>
-  <p>The scripts also fetch the public pages of your own website to read titles, headings
-  and other on-page elements. Claude then combines the three sources to explain what to
-  improve.</p>
+<section class="sec" id="reads"><div class="w">
+  <div class="sechead"><h2>Three sources, one answer</h2><p class="lead">Each source knows part of the story. WiseCrawl joins them page by page, so Claude can see what is wrong and what to write instead.</p></div>
+  <div class="join">
+    <div class="src s1"><h3>Google Search Console</h3><p>What people search, where you rank, how often they click, and whether Google has indexed the page.</p><dl><div><dt>Impressions</dt><dd>41,000</dd></div><div><dt>Clicks</dt><dd>1,010</dd></div><div><dt>Average position</dt><dd>7.8</dd></div></dl></div>
+    <div class="src s2"><h3>Google Analytics 4</h3><p>What visitors do after they arrive: visits, engagement and key events, by page and by channel.</p><dl><div><dt>Visits from search</dt><dd>930</dd></div><div><dt>Engaged</dt><dd>57%</dd></div><div><dt>Newsletter sign-ups</dt><dd>14</dd></div></dl></div>
+    <div class="src s3"><h3>Your public pages</h3><p>Titles, descriptions, headings, links, images and errors, read directly from your site.</p><dl><div><dt>Status</dt><dd>OK</dd></div><div><dt>Words</dt><dd>1,840</dd></div><div><dt>Mentions “ratio” in title</dt><dd>No</dd></div></dl></div>
+    <div class="out" style="grid-column:1/-1"><h3>The page answers the search. Its title doesn’t say so.</h3><dl><dt>Title now</dt><dd class="old">Our Guide | Fern &amp; Bean</dd><dt>Suggested title</dt><dd>French Press Ratio and Brewing Guide | Fern &amp; Bean</dd></dl></div>
+  </div>
+  <p class="fine">Example for one page of the same invented site.</p>
+</div></section>
 
-  <h2>How it uses your Google data</h2>
-  <ul>
-    <li>Access is <strong>read-only</strong>. WiseCrawl requests two permissions: view Search
-    Console data, and see and download Google Analytics data. It cannot change anything in
-    either product.</li>
-    <li>Data goes from Google directly to your computer. The project operates no server and
-    receives none of your data.</li>
-    <li>You can remove the app's access at any time in your
-    <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</li>
-  </ul>
-  <p>The details are in the <a href="privacy.html">privacy policy</a>.</p>
+<section class="sec lock" id="access"><div class="w">
+  <h2>Read-only</h2>
+  <p class="lead">WiseCrawl asks Google for two permissions, and neither can change anything. It uses the data only to answer your questions about your own sites.</p>
+  <div class="can">
+    <div><h3>What you allow</h3><ul><li><strong>View Search Console data</strong>, to show how your pages perform in Google search and whether they are indexed.</li><li><strong>See and download your Google Analytics data</strong>, to show what visitors do after they arrive.</li></ul></div>
+    <div><h3>What it can’t do</h3><ul><li>Change settings, users or reports</li><li>Submit or remove sitemaps</li><li>Edit your website</li></ul></div>
+    <div><h3>Where your data goes</h3><ul><li>From Google straight to your computer. WiseCrawl has no server.</li><li>What Claude reads becomes part of your Claude conversation.</li><li>You can <a href="https://myaccount.google.com/permissions">remove access</a> at any time.</li></ul></div>
+  </div>
+  <p style="margin-top:36px;max-width:60em">WiseCrawl’s use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Read the <a href="privacy.html">privacy policy</a>.</p>
+</div></section>
 
-  <h2>Availability</h2>
-  <p>WiseCrawl is in early access and not yet open to the public. For questions, or to ask
-  about access, <a href="https://github.com/rezartr/wisecrawl-site/issues">contact us</a>.</p>
-
-  <footer>
-    <a href="privacy.html">Privacy policy</a> ·
-    <a href="https://github.com/rezartr/wisecrawl-site/issues">Contact</a>
-  </footer>
+<section class="sec"><div class="w">
+  <div class="sechead"><h2>Start with one question</h2><p class="lead">You need Claude on your computer, Python 3.8 or newer, and a Google account that can already see your site’s data.</p></div>
+  <ol class="steps">
+    <li><h3>Install the plugin</h3><p>In the Claude desktop app or in Claude Code.</p></li>
+    <li><h3>Sign in to Google</h3><p>Once, on Google’s own page. The sign-in is saved only on your computer.</p></li>
+    <li><h3>Ask about your site</h3><p>“Audit example.com and tell me what to fix first.”</p></li>
+  </ol>
+  <div class="go"><a class="btn" href="guide.html">Read the guide</a><span>WiseCrawl is in early access, by invitation. <a href="https://github.com/rezartr/wisecrawl-site/issues">Ask for access</a>.</span></div>
+</div></section>
 </main>
+<footer><div class="w">
+  <div><span>An independent project, not made or endorsed by Google or Anthropic.</span>
+  <nav aria-label="Footer"><a href="guide.html">Guide</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/rezartr/wisecrawl-site/issues">Contact</a></nav></div>
+  <p class="big" aria-hidden="true">WiseCrawl</p>
+</div></footer>
 </body>
 </html>
