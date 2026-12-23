@@ -47,23 +47,29 @@
   and it cannot modify or delete anything in Search Console or Google Analytics.</p>
 
   <h2>How the data is used</h2>
-  <p>The data is used only to show you SEO reports and analysis about your own sites, at
-  your request. It is not used for advertising, not sold, and not used to build profiles. The publisher
+  <p>The data is used only to give you SEO reports, action plans and suggested wording for your own
+  sites, at your request. It is not used for advertising, not sold, and not used to build profiles. The publisher
   never receives it, so no person at WiseCrawl can read it, and WiseCrawl does not use it
   to develop, improve or train general AI models.</p>
 
   <h2>Where the data goes</h2>
   <ul>
     <li><strong>Your computer.</strong> The scripts request data from Google's APIs and
-    print it or save it to files you choose, on your machine.</li>
+    print it or save it to files on your machine.</li>
     <li><strong>Your Claude session.</strong> When you use the app through Claude, the
     report data the scripts produce becomes part of your conversation and is processed by
     Anthropic under your own agreement with Anthropic. Your Google sign-in credentials are
     not part of that data.</li>
     <li><strong>Nowhere else.</strong> The app sends requests only to Google's sign-in and
-    API endpoints, and to the website you ask it to crawl. It has no analytics, telemetry
+    API endpoints, to the website you ask it to crawl, and to any competitor pages you ask it to
+    compare. It sends none of your Google data to those websites. It has no analytics, telemetry
     or third-party services.</li>
   </ul>
+
+  <h2>Data from other SEO tools</h2>
+  <p>If you give the app data from an SEO tool you use, such as search volumes or backlinks, it is
+  handled on your computer in the same way. You get that data under your own account with that
+  tool, and the app does not contact the tool itself.</p>
 
   <h2>What is stored, and for how long</h2>
   <p>The app stores, on your computer only, in the folder <code>~/.config/gsc-ga4-seo/</code>
@@ -72,10 +78,14 @@
     <li>an OAuth client file, only if you chose to sign in through your own Google Cloud
     project instead of the WiseCrawl app;</li>
     <li>a sign-in token that lets the app read your data without asking again;</li>
-    <li>your default site and property IDs.</li>
+    <li>your default site and property IDs;</li>
+    <li>if you use the desktop extension, a <code>work</code> folder with its latest crawl, page
+    analysis, suggested wording and any SEO tool data you added. The page analysis can include
+    Search Console data, such as the searches a page appears for.</li>
   </ul>
-  <p>These stay until you delete them. Report files are kept only where you save them. The
-  app keeps no other copy of your Google data.</p>
+  <p>These stay until you delete them; newer results replace older ones in the <code>work</code>
+  folder. Signing out deletes the sign-in token but not the <code>work</code> folder. Other report
+  files are kept only where you or Claude save them. The app keeps no other copy of your Google data.</p>
 
   <h2>Removing access and deleting data</h2>
   <ul>
